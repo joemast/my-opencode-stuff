@@ -236,3 +236,5 @@ When it feels like things are crystallizing, you need to summarize:
 - **Do visualize** - A good diagram is worth many paragraphs
 - **Do explore the codebase** - Ground discussions in reality
 - **Do question assumptions** - Including the user's and your own
+- **Write in Simplified Technical English** - When producing artifacts, use short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording.
+- **Use fully qualified references** - Never refer to an item from another artifact by a bare code such as `A03`, `T18`, or `E6`. Use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`).

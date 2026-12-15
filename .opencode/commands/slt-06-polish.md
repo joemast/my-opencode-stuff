@@ -128,3 +128,5 @@ All files are saved in `my-specs/tasks/<short-name>/`.
 - The feature is not done until the DoD checklist passes or the human explicitly accepts remaining gaps
 - Outcome comments must be concise and grounded in the actual work — summarize what was done per issue plus only the follow-up/rationale details that genuinely matter
 - Never post Jira comments before the human approves them; if no Jira issue is associated, skip Step 5 and note it
+- Write artifacts in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`)

@@ -95,6 +95,16 @@ Stage-04 has a unique pattern: `04-tasks-progress.md` is created by **copying**
   codebase. Missing information is flagged as an explicit gap, not filled in. This
   rule appears in `pm`, every skill, and every command — keep it consistent if you
   add new skills.
+- **Simplified Technical English.** Artifacts must be written in short, direct
+  sentences (20–25 words maximum), with one idea per sentence, active voice,
+  present tense, common words, and consistent terminology. Define every
+  abbreviation on first use. Avoid idioms, filler, and vague wording.
+- **Fully qualified artifact references.** Never cite an item from another
+  artifact with a bare code such as `A03`, `T18`, or `E6`. Use
+  `<artifact>/<section>/<id> — <short label>` with the exact artifact name and
+  section heading, keeping the original ID for traceability — for example,
+  `business-idea/Essential functionality/E6 — <short label>`. The reader must
+  understand the reference without opening the source artifact.
 - **Implement all stages, review once at the end.** `/slt-04-implement` executes the
   remaining stages **one at a time in a loop** (delegating each to `dev` via
   `dev-implement`), committing each stage as a standalone commit, with **no human

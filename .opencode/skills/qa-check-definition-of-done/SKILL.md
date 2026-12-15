@@ -62,3 +62,5 @@ Gaps summary:
 - Use only the evidence provided to you.
 - Do not assume PRs, subtasks, docs, or leftover work are complete unless the artifacts show that.
 - Be explicit about what remains and why it still matters.
+- Write the artifact in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording.
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`).

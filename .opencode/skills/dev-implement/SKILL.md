@@ -51,3 +51,5 @@ Use this structure:
 - Do not claim tasks are done unless the change and checks support that claim.
 - Report artifact updates that the workflow should make; do not invent or rewrite planning artifacts on your own.
 - If the active stage includes non-coding tasks, note them clearly in `Follow-Up Notes` for the workflow or human to handle.
+- Write the stage result in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording.
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`).

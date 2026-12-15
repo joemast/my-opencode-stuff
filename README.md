@@ -98,6 +98,8 @@ opencode.jsonc       # optional project config (Atlassian MCP example)
 ## Conventions
 
 - **No invention**: every artifact uses only facts from supplied materials; gaps are flagged explicitly.
+- **Simplified Technical English**: artifacts use short, direct sentences, active voice, one idea per sentence, consistent terms, and abbreviations defined at first use.
+- **Fully qualified artifact references**: items from other artifacts are referenced as `<artifact>/<section>/<id> — <short label>` (for example, `business-idea/Essential functionality/E6 — <short label>`), never as bare codes such as `A03`, `T18`, or `E6`.
 - **Human-in-the-loop**: every stage ends with a 🛑 review checkpoint.
 - **Artifact-driven routing**: `/slt` reads the task directory to detect the next action.
 - **Accumulative context**: each stage reads ALL upstream artifacts.

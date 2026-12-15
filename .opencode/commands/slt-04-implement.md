@@ -110,3 +110,5 @@ All files are saved in `my-specs/tasks/<short-name>/`.
 - Do not make changes to any incoming planning artifacts
 - Report non-coding tasks or any issues or open questions in the final result for the human to handle
 - If the plan is missing detail needed for safe implementation, raise that gap instead of guessing — and stop the loop if continuing would be unsafe
+- Write artifacts in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`)

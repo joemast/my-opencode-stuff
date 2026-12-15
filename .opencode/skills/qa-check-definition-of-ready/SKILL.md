@@ -66,3 +66,5 @@ Readiness: <calculated percentage>
 - For items 6.3 and 6.4, judge against the "Broader Context & Parent Activity" section of the business-idea artifact: flag a missing or undescribed broader context as a gap, and flag a missing parent issue as a **blocker** for any issue type except Bug (a Bug needs no parent — mark 6.4 `N/A — Bug`).
 - Keep answers concise and faithful to the source.
 - Focus on readiness for the Focus stage, not on general release, rollout, or support obligations.
+- Write the artifact in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording.
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`).

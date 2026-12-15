@@ -54,3 +54,5 @@ Use this structure:
 - Do not request unrelated refactors.
 - Compare the result against the implementation plan, not against imagined future work.
 - Prefer an implementation-independent reviewer configuration when the caller can choose the model or agent.
+- Write the artifact in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording.
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`).

@@ -112,3 +112,5 @@ If the file with such name already exist, just overwrite it.
 - If required artifacts for the selected checklist are missing, tell the user what's needed
 - Save the checklist output to the appropriate stage-numbered file (e.g., re-running kickoff readiness overwrites `01-kickoff-checklist.md`)
 - Do not modify the checklist templates — just use output from the sub-agents to create new files with the presented results
+- Write artifacts in Simplified Technical English: short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology. Define every abbreviation on first use; avoid idioms, filler, and vague wording
+- Reference items from other artifacts with fully qualified references, never bare codes such as `A03`, `T18`, or `E6`: use `<artifact>/<section>/<id> — <short label>` with the exact artifact name and section heading, and keep the original ID for traceability (for example, `business-idea/Essential functionality/E6 — <short label>`)

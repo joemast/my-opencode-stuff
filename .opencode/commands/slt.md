@@ -93,6 +93,10 @@ All task artifacts are stored in `my-specs/tasks/<short-name>/` with stage-numbe
 | `05-` | Review | `dev-review.md`, `qa-review.md`, `review-summary.md` |
 | `06-` | Polish | `done-checklist.md` |
 
+Every artifact follows two shared writing standards:
+- **Simplified Technical English** — short, direct sentences (20–25 words maximum), one idea per sentence, active voice, present tense, common words, and consistent terminology; define abbreviations on first use.
+- **Fully qualified references** — refer to items from other artifacts as `<artifact>/<section>/<id> — <short label>` (for example, `business-idea/Essential functionality/E6 — <short label>`), never as bare codes such as `A03`, `T18`, or `E6`.
+
 ---
 
 ## Rules
